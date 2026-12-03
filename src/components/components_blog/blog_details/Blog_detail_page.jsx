@@ -1,4 +1,5 @@
 import Image from "next/image";
+import BlogContent from "./BlogContent";
 
 export default function Blog_detail({ result }) {
   const { blog } = result;
@@ -67,8 +68,8 @@ export default function Blog_detail({ result }) {
 
 
               <div className="w-full">
-                <div className="mt-5" dangerouslySetInnerHTML={{ __html: blog.content }}>
-
+                <div className="mt-5">
+                  <BlogContent html={blog.content} />
                 </div>
               </div>
 
