@@ -3,6 +3,7 @@ import Script from "next/script";
 import Header from "../components/header/Header";
 import Footer from "../components/footer/Footer";
 import "./globals.css";
+import Banner from "@/components/Banner/Banner";
 
 export const metadata: Metadata = {
   title: "Vogue Fix My Motor | Engine Repair & Diagnostics in Grays, Essex",
@@ -48,6 +49,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <Footer />
           </div>
         </div>
+        <Banner />
       </body>
     </html>
   );
